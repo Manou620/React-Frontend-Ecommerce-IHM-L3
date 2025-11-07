@@ -1,0 +1,134 @@
+/*------------- LOGOS -------------------- */
+.web_info{
+    display: flex;
+    align-items: center;
+     /* mila ahena a media querie  */
+    justify-content: space-between;
+}
+
+/* logo */
+.logo_container{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logo_title{
+    font-size: large;
+    font-weight: 700;
+    color: #ececec;
+}
+
+/* droite */
+
+.web_tool_container{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 10%;
+}
+
+/* rechercher */
+.search_container{
+    display: flex;
+    position: relative;
+    align-items: center;
+    width: 300px;
+}
+
+.search_icon{
+    width: 18px;
+    height: 18px;
+    margin-right: -22px;
+    z-index: 1;
+}
+
+.search_input{
+    width: 100%;
+    padding-left: 38px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: aliceblue;
+    color: darkslategray;
+    height: 20px;
+}
+
+.search_input:focus{
+    border: 1px solid transparent;
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* user profile */
+
+.account_container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.user_text{
+    font-weight: 500;
+    color: #ececec;padding-top: -3px;
+}
+
+.menuBtn{
+    width: 30px;
+    height: 30px;
+    margin-right: 9%;
+    border-radius: 5px;
+    background-color: #331d2c;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+.menuBtn:hover{
+    background-color: #65435a;
+    border: 1px solid transparent;;
+}
+
+
+/*------------- NAVBAR ------------------*/
+.nav_bar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+/* liens */
+
+.nav_link{
+    text-decoration: none;
+    color: aliceblue;
+    cursor: pointer;
+    padding-inline: 10px;
+    font-weight: 600;
+}
+
+.nav_link:hover{
+    color: rgb(178, 178, 178);
+}
+
+.active{
+    text-decoration: none;
+    color: #331d2c;
+    background-color: #a78295; 
+    /* jerena fika */
+}
+
+
+.nav_links_container, .function_links_container{
+    display: flex;
+    gap: 10px;
+}
+
+.function_links_container{
+    display: flex;
+    gap: 80px;
+    width: 219px;
+}
